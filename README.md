@@ -2,6 +2,7 @@
 
 Analysis of 13.3 million hourly origin–destination records of Bay Area Rapid Transit (BART), January 2016 – May 2017: five data analytics questions, a station distance matrix and a model that predicts weekday morning commuters between any two stations.
 
+Kaggle notebook: [BART Ridership — Busiest Stations & Commute Model](https://www.kaggle.com/code/ranazyurt/bart-ridership-busiest-stations-commute-model)  
 Dataset: [Bay Area Rapid Transit Ridership (Kaggle)](https://www.kaggle.com/datasets/saulfuh/bart-ridership)
 
 ## Answers
